@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #f8fafc;
+  font-family: var(--font-sans);
+  color: #1e293b;
+}
+
+.neon-box {
+  background-color: #150a0b;
+  border: 1px solid #ef3e36;
+  box-shadow: 0 0 8px #ef3e36, inset 0 0 8px #ef3e36;
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-text-gold {
+  font-family: 'Hahmlet', serif;
+  color: #ffffff;
+  text-shadow: 
+    0 0 2px #ffffff,
+    0 0 7px #ffca22,
+    0 0 14px #ffca22,
+    0 0 22px #ff8f00,
+    0 0 32px #ff8f00;
+}
+
+.neon-text-red {
+  font-family: 'Hahmlet', serif;
+  color: #ffffff;
+  text-shadow: 
+    0 0 2px #ffffff,
+    0 0 7px #ef3e36,
+    0 0 14px #ef3e36,
+    0 0 22px #d32f2f,
+    0 0 32px #b71c1c;
+}
+
